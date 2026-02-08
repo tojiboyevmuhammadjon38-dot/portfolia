@@ -325,7 +325,47 @@ img {
   font-size: 28px;
   font-weight: 600;
   text-align: center;
+   object-fit: cover ;
  
+}
+
+.p-usdoz{
+  font-family: sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  color: white;
+}
+
+.div-ustoz{
+  background: linear-gradient(1440deg, #000000, #ff0000 );
+  height: 500px;
+   border-radius: 20px;
+  border: 1px solid red;
+ 
+}
+.div-ustoz:hover{  
+background: linear-gradient(40deg, #000000, #ff0000 );
+  transition: 500ms;
+ 
+}
+
+.h2-uhtuch{
+  font-family: sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  color: white;
+
+}
+
+.img-uhtuch{
+  border-radius: 20px ;
+  object-fit: cover;
+}
+
+.dafgj{
+  margin-bottom: 313px;
+  display: flex;
+  gap: 500px;
 }
 
 .back-page {
